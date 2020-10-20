@@ -38,7 +38,7 @@ In many cases it's beneficial to know what API endpoints have good test coverage
         // This block is run before any test of project is executed
         public Config()
         {
-            StoryLine.Rest.Config.AddResponseLogger(_responseLogger);
+            GodelTech.StoryLine.Rest.Config.AddResponseLogger(_responseLogger);
         }
 
         // This block is executed after all tests of test project are executed
