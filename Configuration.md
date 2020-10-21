@@ -28,7 +28,7 @@ It's possible to specify more than one assembly. Usually it's not practical to s
 
 ## Test execution log configuration
 
-In many cases it's beneficial to know what API endpoints have good test coverage and which doesn't have any test. In order to get this information [GodelTech.StoryLine.Rest.Coverage](https://github.com/DiamondDragon/StoryLine.Rest.Coverage) tool can be used. One of parameters used by tool is test execution log. This log can be configured by adding lines below.
+In many cases it's beneficial to know what API endpoints have good test coverage and which doesn't have any test. In order to get this information [GodelTech.StoryLine.Rest.Coverage](https://github.com/GodelTech/GodelTech.StoryLine.Rest.Coverage/) tool can be used. One of parameters used by tool is test execution log. This log can be configured by adding lines below.
 
     // Test initializer for XUnit test framework
     public class Config : IDisposable
